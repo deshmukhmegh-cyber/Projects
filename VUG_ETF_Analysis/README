@@ -1,0 +1,33 @@
+# VUG ETF Analysis: Moving-Average Signals & Prophet Forecasting
+
+## Overview
+This project analyzes **Vanguard Growth ETF (VUG)** historical prices and builds:
+- **Trading signals** using a **30-day vs 90-day SMA crossover** (Buy/Sell)
+- **Time-series forecasting** using **Facebook/Meta Prophet** with error evaluation
+
+Data is downloaded from **Yahoo Finance (yfinance)** for **2019-01-01 to 2024-12-31**.
+
+## Key Outputs
+- Descriptive stats (mean, std, min/max, median) for closing prices  
+- Price + SMA plots and Buy/Sell markers  
+- Simple estimated profit from signal pairs  
+- Prophet model trained on **80% train / 20% test**, evaluated using **MAE**  
+- **90-day forecast** with trend/seasonality components
+
+## Tech Stack
+Python, pandas, numpy, matplotlib, yfinance, Prophet, scikit-learn, PySpark (Spark session setup)
+
+## How to Run
+1. Install dependencies:
+   `pip install yfinance pandas numpy matplotlib prophet scikit-learn pyspark findspark`
+2. Run:
+   `python vug_etf_signals_prophet_forecast.py`
+   *(or open the notebook: `MS5114_Asssignment_MEGHA_DESHMUKH.ipynb`)*
+
+## Files Generated
+- `VUG_data.csv`
+- `VUG_Forecast.csv`
+- `meghadeshmukh_prophet_model_VUG.pkl`
+- `meghadeshmukh_prophet.json`
+
+> Educational project only — not financial advice.
